@@ -1,4 +1,4 @@
-Introduction
+### Introduction
 This is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non-functional requirements of the Japanese Writing Evaluator System. For this system our objective and vision is to create a cross platform ionic app. This app needs to be able to allow users to upload images of symbols/words/sentences to the system and get evaluated on it. This will give the user an idea of how efficient they are in writing Japanese.
 
 
@@ -22,8 +22,8 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * The software should detect a character of an uploaded image without specifying what character it is supposed to be.
 * Let it work for katakana and a few kanji.
 
-Suggestions on symbols the user could attempt
-Identifying the writing style based off the uploaded image
+* Suggestions on symbols the user could attempt
+* Identifying the writing style based off the uploaded image
 
 ### Service Contracts
 
