@@ -1,12 +1,23 @@
 ### Introduction
-Herein is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non functional requirements of the Japanese Writing Evaluator System. The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The System should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
+Herein is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non functional requirements of the Japanese Writing Evaluator System. The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
 
 ### User characteristics
 (Describe !the general characteristics  of the intended users including educational
 level, experience, expertise, and technical skills)
-The intended users of JWE will be learners of the Japanese language. Their educational level should be that the user can write Japanese. Their expertise should be of basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No IT expertise or experience required. 
+The intended users of JWE will be learners of the Japanese language. Their educational level should be that the user can write Japanese. Their expertise should be of a basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
 ### Functional requirements
+● The user should be able to upload an image of a written symbol.
+● The uploaded symbol should be evaluated by detecting the strokes in the image. 
+● Various strokes must be matched against their counterparts in the image.
+● The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
+● Highlight which strokes and relations do not match precisely.
+● Must work for the hiragana alphabet. It can be limited to a small set of characters.
+
+● Show how the strokes can be adjusted to score better.
+● Allow uploading images of entire words and sentences. Evaluate the quality of each character individually and how each character looks compared to one another.
+● The software should detect a character of an uploaded image without specifying what character it is supposed to be.
+● Let it work for katakana and a few kanji.
 
 ### Service Contracts
 
@@ -19,7 +30,7 @@ The intended users of JWE will be learners of the Japanese language. Their educa
 * Availability:
 > For any system availability is important because what is the point of the system if it is not always available.
 > We plan to have the system available 95% of the time.
-> We hope to also host the system with a third part that has multiples of servers so that if one is down the is always back up also.
+> We hope to also host the system with a third party that has multiple servers so that if one is down the is always back up also.
 * Scalability:
 
 
