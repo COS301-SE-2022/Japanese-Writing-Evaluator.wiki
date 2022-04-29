@@ -4,7 +4,7 @@ Herein is a comprehensive overview of the SRS (System Requirement Specification)
 ### User characteristics
 (Describe !the general characteristics  of the intended users including educational
 level, experience, expertise, and technical skills)
-The intended users of JWE will be learners of the Japanese language. Their educational level would vary from preschool to teacher since this is an educational tool. Their expertise should be of basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6-60. No IT expertise or experience required. Physical attributes should be of able body (do we accommodate for disable people?)  
+The intended users of JWE will be learners of the Japanese language. Their educational level would vary from preschool to teacher since this is an educational tool. Their expertise should be of basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No IT expertise or experience required. 
 
 
 ### Service Contracts
