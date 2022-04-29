@@ -1,5 +1,9 @@
-### Introduction
-Herein is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non functional requirements of the Japanese Writing Evaluator System. The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
+Introduction
+This is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non-functional requirements of the Japanese Writing Evaluator System. For this system our objective and vision is to create a cross platform ionic app. This app needs to be able to allow users to upload images of symbols/words/sentences to the system and get evaluated on it. This will give the user an idea of how efficient they are in writing Japanese.
+
+
+### Description
+The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
 
 ### User characteristics
 
@@ -17,6 +21,9 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Allow uploading images of entire words and sentences. Evaluate the quality of each character individually and how each character looks compared to one another.
 * The software should detect a character of an uploaded image without specifying what character it is supposed to be.
 * Let it work for katakana and a few kanji.
+
+Suggestions on symbols the user could attempt
+Identifying the writing style based off the uploaded image
 
 ### Service Contracts
 
