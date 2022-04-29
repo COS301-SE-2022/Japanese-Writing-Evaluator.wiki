@@ -14,8 +14,9 @@ The intended users of JWE will be learners of the Japanese language. Their educa
 ### Quality requirements
 
 * Reliability:
+> In terms of reliability the user obviously expects the system to be reliable when giving feedback, thus the AI we create will have a high accuracy rate.
 * Availability:
- For any system availability is important because what is the point of the system if it is not always available.
+> For any system availability is important because what is the point of the system if it is not always available.
 > We plan to have the system available 95% of the time.
 > We hope to also host the system with a third part that has multiples of servers so that if one is down the is always back up also.
 * Scalability:
