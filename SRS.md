@@ -6,6 +6,7 @@ Herein is a comprehensive overview of the SRS (System Requirement Specification)
 level, experience, expertise, and technical skills)
 The intended users of JWE will be learners of the Japanese language. Their educational level should be that the user can write Japanese. Their expertise should be of basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No IT expertise or experience required. 
 
+### Functional requirements
 
 ### Service Contracts
 
