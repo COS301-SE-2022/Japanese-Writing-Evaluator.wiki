@@ -11,7 +11,7 @@ The intended users of JWE will be learners of the Japanese language. Their educa
 ### Service Contracts
 
 ### Class diagram
-![]("C:\Users\vhule\Downloads\JWE domain model (1).jpg")
+![JWE domain model (1)](https://user-images.githubusercontent.com/49733146/165954765-b5e05b29-20fe-4d56-a7f7-d9b493e74084.jpg)
 ### Quality requirements
 
 * Reliability:
@@ -21,6 +21,8 @@ The intended users of JWE will be learners of the Japanese language. Their educa
 > We plan to have the system available 95% of the time.
 > We hope to also host the system with a third part that has multiples of servers so that if one is down the is always back up also.
 * Scalability:
+
+
 > The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable and can be used by multiple clients at a time.
 * Usability:
 > We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
