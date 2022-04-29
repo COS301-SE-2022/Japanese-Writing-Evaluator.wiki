@@ -11,7 +11,7 @@ The intended users of JWE will be learners of the Japanese language. Their educa
 ### Service Contracts
 
 ### Class diagram
-
+![]("C:\Users\vhule\Downloads\JWE domain model (1).jpg")
 ### Quality requirements
 
 * Reliability:
