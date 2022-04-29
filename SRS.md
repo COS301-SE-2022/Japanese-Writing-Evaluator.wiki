@@ -7,17 +7,17 @@ level, experience, expertise, and technical skills)
 The intended users of JWE will be learners of the Japanese language. Their educational level should be that the user can write Japanese. Their expertise should be of a basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
 ### Functional requirements
-● The user should be able to upload an image of a written symbol.
-● The uploaded symbol should be evaluated by detecting the strokes in the image. 
-● Various strokes must be matched against their counterparts in the image.
-● The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
-● Highlight which strokes and relations do not match precisely.
-● Must work for the hiragana alphabet. It can be limited to a small set of characters.
+* The user should be able to upload an image of a written symbol.
+* The uploaded symbol should be evaluated by detecting the strokes in the image. 
+* Various strokes must be matched against their counterparts in the image.
+* The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
+* Highlight which strokes and relations do not match precisely.
+* Must work for the hiragana alphabet. It can be limited to a small set of characters.
 
-● Show how the strokes can be adjusted to score better.
-● Allow uploading images of entire words and sentences. Evaluate the quality of each character individually and how each character looks compared to one another.
-● The software should detect a character of an uploaded image without specifying what character it is supposed to be.
-● Let it work for katakana and a few kanji.
+* Show how the strokes can be adjusted to score better.
+* Allow uploading images of entire words and sentences. Evaluate the quality of each character individually and how each character looks compared to one another.
+* The software should detect a character of an uploaded image without specifying what character it is supposed to be.
+* Let it work for katakana and a few kanji.
 
 ### Service Contracts
 
