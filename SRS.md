@@ -2,9 +2,8 @@
 Herein is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non functional requirements of the Japanese Writing Evaluator System. The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
 
 ### User characteristics
-(Describe !the general characteristics  of the intended users including educational
-level, experience, expertise, and technical skills)
-The intended users of JWE will be learners of the Japanese language. Their educational level should be that the user can write Japanese. Their expertise should be of a basic level. The technical skills of the user should consist of uploading pictures onto the system.the age range should be from 6+ years of age. No, IT expertise or experience is required. 
+
+The intended users of JWE will be learners of the Japanese language.Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have the competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system.The age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
 ### Functional requirements
 * The user should be able to upload an image of a written symbol.
