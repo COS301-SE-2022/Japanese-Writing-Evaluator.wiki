@@ -9,4 +9,24 @@ Herein is a comprehensive overview of the SRS (System Requirement Specification)
 
 ### Quality requirements
 
+* Reliability:
+* Availability:
+ For any system availability is important because what is the point of the system if it is not always available.
+> We plan to have the system available 95% of the time.
+> We hope to also host the system with a third part that has multiples of servers so that if one is down the is always back up also.
+* Scalability:
+> The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable and can be used by multiple clients at a time.
+* Usability:
+> We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
+> We plan to achieve this by creating a UI that is easy to use and very functional.
+* Security:
+> In terms of security the system does not have a lot of sensitive information thus integrity is not prioritised, however we can practise it in the sense of protecting user login information.
+> It is However very important to secure the system as a whole. The low coupling of the system adds a layer of security in that corrupting a part of the system will not affect the system as the whole.
+> We also plan to use prepared statements to prevent SQL injection.
+* MAINTAINABILITY:
+> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easy.
+* Reusability:
+ > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
+ > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
+
 ### Trace-ability matrix
