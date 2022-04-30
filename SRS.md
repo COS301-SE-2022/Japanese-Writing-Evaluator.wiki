@@ -28,7 +28,8 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 ### Service Contracts
 
 ### Class diagram
-![JWE domain model (1)](https://user-images.githubusercontent.com/49733146/165954765-b5e05b29-20fe-4d56-a7f7-d9b493e74084.jpg)
+![JWE domain model (2)](https://user-images.githubusercontent.com/49733146/166101785-84a56d95-13cc-48a8-907e-f7c477097eb5.jpg)
+
 ### Quality requirements
 
 * Reliability:
