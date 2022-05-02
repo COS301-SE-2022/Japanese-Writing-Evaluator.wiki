@@ -27,7 +27,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ### Service Contracts
 
-## 1.1 Login
+# 1.1 Login
   Service Contract Name:
    
   Pre-conditions:
@@ -38,7 +38,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
   
-## 1.2 SignUp
+# 1.2 SignUp
   Service Contract Name:
    
   Pre-conditions:
@@ -49,7 +49,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-## 1.3 Upload Image
+# 1.3 Upload Image
   Service Contract Name:
    
   Pre-conditions:
@@ -60,7 +60,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-## 1.4 Forgotten Password
+# 1.4 Forgotten Password
   Service Contract Name:
    
   Pre-conditions:
@@ -71,7 +71,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-## 1.5 Suggest Characters
+# 1.5 Suggest Characters
   Service Contract Name:
    
   Pre-conditions:
@@ -81,6 +81,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   Actors:
 
   Scenario:
+
 
 
 ### Class diagram
