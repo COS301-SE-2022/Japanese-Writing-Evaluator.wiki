@@ -1,15 +1,15 @@
-### Introduction
+# Introduction
 This is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non-functional requirements of the Japanese Writing Evaluator System. For this system our objective and vision is to create a cross platform ionic app. This app needs to be able to allow users to upload images of symbols/words/sentences to the system and get evaluated on it. This will give the user an idea of how efficient they are in writing Japanese.
 
 
-### Description
+# Description
 The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
 
-### User characteristics
+# User characteristics
 
 The intended users of JWE will be learners of the Japanese language.Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have the competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system.The age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
-### Functional requirements
+# Functional requirements
 * The user should be able to upload an image of a written symbol.
 * The uploaded symbol should be evaluated by detecting the strokes in the image. 
 * Various strokes must be matched against their counterparts in the image.
@@ -25,9 +25,9 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Suggestions on symbols the user could attempt
 * Identifying the writing style based on the uploaded image
 
-### Service Contracts
+# Service Contracts
 
-# 1.1 Login
+## 1.1 Login
   Service Contract Name:
    
   Pre-conditions:
@@ -38,7 +38,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
   
-# 1.2 SignUp
+## 1.2 SignUp
   Service Contract Name:
    
   Pre-conditions:
@@ -49,7 +49,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-# 1.3 Upload Image
+## 1.3 Upload Image
   Service Contract Name:
    
   Pre-conditions:
@@ -60,7 +60,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-# 1.4 Forgotten Password
+## 1.4 Forgotten Password
   Service Contract Name:
    
   Pre-conditions:
@@ -71,7 +71,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-# 1.5 Suggest Characters
+## 1.5 Suggest Characters
   Service Contract Name:
    
   Pre-conditions:
@@ -84,7 +84,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 
 
-### Class diagram
+# Class diagram
 ![JWE domain model (3)](https://user-images.githubusercontent.com/49733146/166101843-2438f25f-a669-42aa-9961-112ffd71015d.jpg)
 
 ### Quality requirements
@@ -112,4 +112,4 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
 
-### Trace-ability matrix
+# Trace-ability matrix
