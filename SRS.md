@@ -23,9 +23,65 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Let it work for katakana and a few kanji.
 
 * Suggestions on symbols the user could attempt
-* Identifying the writing style based off the uploaded image
+* Identifying the writing style based on the uploaded image
 
 ### Service Contracts
+
+## 1.1 Login
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+  
+## 1.2 SignUp
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.3 Upload Image
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.4 Forgotten Password
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.5 Suggest Characters
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
 
 ### Class diagram
 ![JWE domain model (3)](https://user-images.githubusercontent.com/49733146/166101843-2438f25f-a669-42aa-9961-112ffd71015d.jpg)
