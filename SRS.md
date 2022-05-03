@@ -82,7 +82,16 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
+## 1.6 Suggest Characters
+  Service Contract Name:
+   
+  Pre-conditions:
 
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
 
 # Class diagram
 ![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
