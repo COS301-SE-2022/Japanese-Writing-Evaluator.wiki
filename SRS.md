@@ -82,7 +82,95 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-## 1.6 Suggest Characters
+## 1.6 Get Feedback
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.7 Send Image
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.8 View Average Score
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.9 Isolate Character
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.10 Identify Character
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.11 Detect Stroke
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.12 Compare Stroke
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.13 Compare Character
+  Service Contract Name:
+   
+  Pre-conditions:
+
+  Post-conditions:
+
+  Actors:
+
+  Scenario:
+
+## 1.14 Report Score
   Service Contract Name:
    
   Pre-conditions:
