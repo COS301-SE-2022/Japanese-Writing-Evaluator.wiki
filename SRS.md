@@ -28,26 +28,38 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 # Service Contracts
 
 ## 1.1 Login
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
+**Service Contract Name:**
+     *  Login which takes in the user email and password. 
   
+**Pre-conditions:**
+    * The user must be a registered user.
+    * A valid email address and password must be provided.
+  
+**Post-conditions:**
+    * The user will be signed into the system and navigated to the main/landing page.
+  
+**Actors:**
+    * The User as the client of the system.
+  
+**Scenario:**
+    * The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
+
 ## 1.2 SignUp
-  Service Contract Name:
-   
-  Pre-conditions:
+**Service Contract Name:**
+   * SingUp which takes in the user information(name, password and email) then creates a user
+  
+**Pre-conditions:**
+   * The user must not be a registered user.
+  
+**Post-conditions:**
+   * A verified user must be created.
+   * The user will be navigated to the sign page.
+  
+**Actors:**
+   * The User as the client of the system.
 
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
+**Scenario:**
+   * The user wants to have access to the system but is not registered/verified they go to the signup page and they can register. 
 
 ## 1.3 Upload Image
   Service Contract Name:
@@ -61,15 +73,21 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   Scenario:
 
 ## 1.4 Forgotten Password
-  Service Contract Name:
-   
-  Pre-conditions:
+**Service Contract Name:**
+   *  Forget password which takes in the user verified email  and the new password.
 
-  Post-conditions:
+**Pre-conditions:**
+   * The user must be a registered user with a verified email.
 
-  Actors:
+**Post-conditions:**
+   * The password of the user is changed.
+   * The user is navigated to the login page.
 
-  Scenario:
+**Actors:**
+   * User as the client to the system.
+
+**Scenario:**
+   * When a registered user forgets their password and wants to access the system they click the forgot password and they are sent an email with the link to the forgot password page. They then can change their password and now with their new password they can access the system.
 
 ## 1.5 Suggest Characters
   Service Contract Name:
@@ -160,15 +178,23 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   Scenario:
 
 ## 1.13 Compare Character
-  Service Contract Name:
-   
-  Pre-conditions:
+**Service Contract Name:**
+   * CompareCharacter which takes in a character.
 
-  Post-conditions:
+**Pre-conditions:**
+   *  The user must be a registered user.
+   * The user must have already uploaded an image.
+   * The image must have already passed through an isolated character,if it is not a single character.
 
-  Actors:
+**Post-conditions:**
+   * The function must return the proficiency score.
+   * Then pass that into reportScore.
 
-  Scenario:
+**Actors:**
+   * AI
+
+**Scenario:**
+   *  The user uploads the image and the AI compares the whole character to the saved character to check how accurate the character is.
 
 ## 1.14 Report Score
   Service Contract Name:
