@@ -29,20 +29,20 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.1 Login
 **Service Contract Name:**
-     *  Login which takes in the user email and password. 
+*  Login which takes in the user email and password. 
   
 **Pre-conditions:**
-    * The user must be a registered user.
-    * A valid email address and password must be provided.
+* The user must be a registered user.
+* A valid email address and password must be provided.
   
 **Post-conditions:**
-    * The user will be signed into the system and navigated to the main/landing page.
+* The user will be signed into the system and navigated to the main/landing page.
   
 **Actors:**
-    * The User as the client of the system.
+* The User as the client of the system.
   
 **Scenario:**
-    * The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
+* The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
 
 ## 1.2 SignUp
 **Service Contract Name:**
