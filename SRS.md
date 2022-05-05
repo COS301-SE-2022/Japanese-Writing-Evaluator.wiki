@@ -24,6 +24,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 * Suggestions on symbols the user could attempt
 * Identifying the writing style based on the uploaded image
+* Able to evaluate if the image uploaded is acceptable in order to assess.
 
 # Service Contracts
 
@@ -39,14 +40,14 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * The user will be signed into the system and navigated to the main/landing page.
   
 **Actors:**
-* The User as the client of the system.
+* The User is the client of the system.
   
 **Scenario:**
 * The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
 
 ## 1.2 SignUp
 **Service Contract Name:**
-   * SingUp which takes in the user information(name, password and email) then creates a user
+   * SingUp which takes in the user information(name, password and email) and then creates a user
   
 **Pre-conditions:**
    * The user must not be a registered user.
@@ -56,7 +57,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
    * The user will be navigated to the sign page.
   
 **Actors:**
-   * The User as the client of the system.
+   * The User is the client of the system.
 
 **Scenario:**
    * The user wants to have access to the system but is not registered/verified they go to the signup page and they can register. 
@@ -74,7 +75,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.4 Forgotten Password
 **Service Contract Name:**
-   *  Forget password which takes in the user verified email  and the new password.
+   *  Forget password which takes in the user verified email and the new password.
 
 **Pre-conditions:**
    * The user must be a registered user with a verified email.
@@ -100,112 +101,6 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
   Scenario:
 
-## 1.6 Get Feedback
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.7 Send Image
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.8 View Average Score
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.9 Isolate Character
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.10 Identify Character
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.11 Detect Stroke
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.12 Compare Stroke
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
-
-## 1.13 Compare Character
-**Service Contract Name:**
-   * CompareCharacter which takes in a character.
-
-**Pre-conditions:**
-   *  The user must be a registered user.
-   * The user must have already uploaded an image.
-   * The image must have already passed through an isolated character,if it is not a single character.
-
-**Post-conditions:**
-   * The function must return the proficiency score.
-   * Then pass that into reportScore.
-
-**Actors:**
-   * AI
-
-**Scenario:**
-   *  The user uploads the image and the AI compares the whole character to the saved character to check how accurate the character is.
-
-## 1.14 Report Score
-  Service Contract Name:
-   
-  Pre-conditions:
-
-  Post-conditions:
-
-  Actors:
-
-  Scenario:
 
 # Class diagram
 ![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
@@ -234,5 +129,3 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Reusability:
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
-
-# Trace-ability matrix
