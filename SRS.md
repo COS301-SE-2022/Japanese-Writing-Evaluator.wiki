@@ -47,14 +47,14 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.2 SignUp
 **Service Contract Name:**
-   * SingUp which takes in the user information(name, password and email) and then creates a user
+   * SignUp which takes in the user information(name, password and email) and then creates a user
   
 **Pre-conditions:**
    * The user must not be a registered user.
   
 **Post-conditions:**
    * A verified user must be created.
-   * The user will be navigated to the sign page.
+   * The user will be navigated to the signup page.
   
 **Actors:**
    * The User is the client of the system.
@@ -70,7 +70,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
    * The parameter that is required is an image that must be added to the storage service
 
   Post-conditions:
-   * An image is added to the storage service and in the database the path to it is associated with the specific user
+   * An image is added to the storage service and in the database, the path to it is associated with the specific user
 
   Actors:
    * User
@@ -97,15 +97,20 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.5 Suggest Characters
   Service Contract Name:
-   
+   * SuggestChar which is supposed to display possible images that the user could possibly practise.
+
   Pre-conditions:
+  * Each character is already stored within a database.
 
   Post-conditions:
+  * The user can upload an image of the suggested character
 
   Actors:
+  * Both the user as a client and the system
 
   Scenario:
-
+  * The user has logged into the app and is on the homepage, the user taps one of the characters suggested in order to practise that 
+    character, at that moment she/he is given the ability to upload an image of that character.
 
 # Class diagram
 ![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
