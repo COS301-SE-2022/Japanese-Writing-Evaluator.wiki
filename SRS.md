@@ -14,7 +14,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * The uploaded symbol should be evaluated by detecting the strokes in the image. 
 * Various strokes must be matched against their counterparts in the image.
 * The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
-* Highlight which strokes and relations do not match precisely.
+* Highlight which strokes and relations do not match precisely by comparing them to that of the database.
 * Must work for the hiragana alphabet. It can be limited to a small set of characters.
 
 * Show how the strokes can be adjusted to score better.
@@ -25,6 +25,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Suggestions on symbols the user could attempt
 * Identifying the writing style based on the uploaded image
 * Able to evaluate if the image uploaded is acceptable in order to assess.
+* The image and score will be stored to track progress.
 
 # Service Contracts
 
