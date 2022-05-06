@@ -26,6 +26,9 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 * Identifying the writing style based on the uploaded image
 * Able to evaluate if the image uploaded is acceptable in order to assess.
 * The image and score will be stored to track progress.
+* Register a user.
+* Login a user to their personalized homepage.
+* Allow users to reset their password.
 
 # Service Contracts
 
