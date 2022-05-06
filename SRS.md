@@ -64,14 +64,19 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.3 Upload Image
   Service Contract Name:
-   
+   * UploadImage, which is supposed to take in an image and upload it to the storage service
+
   Pre-conditions:
+   * The parameter that is required is an image that must be added to the storage service
 
   Post-conditions:
+   * An image is added to the storage service and in the database the path to it is associated with the specific user
 
   Actors:
+   * User
 
   Scenario:
+   * The upload image function is called and an image is passed in and stored
 
 ## 1.4 Forgotten Password
 **Service Contract Name:**
