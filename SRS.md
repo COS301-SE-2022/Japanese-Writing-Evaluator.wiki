@@ -250,7 +250,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
 
-###Usecas
+# Usecase Diagram
 ![UseCase Diagram](https://user-images.githubusercontent.com/100767058/167320430-2b63cc55-5e93-4aca-9112-2ae7ea2e2f1d.png)
-e Diagram
+
 
