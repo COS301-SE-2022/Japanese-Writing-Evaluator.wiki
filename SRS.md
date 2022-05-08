@@ -83,7 +83,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
    * The upload image function is called and an image is passed in and stored
 
 ## 1.4 Forgotten Password
-**Service Contract Name:**
+  Service Contract Name:**
    *  Forget password which takes in the user verified email and the new password.
 
 **Pre-conditions:**
@@ -96,7 +96,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 **Actors:**
    * User as the client to the system.
 
-**Scenario:**
+**Scenario:
    * When a registered user forgets their password and wants to access the system they click the forgot password and they are sent an email with the link to the forgot password page. They then can change their password and now with their new password they can access the system.
 
 ## 1.5 Suggest Characters
@@ -118,7 +118,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 ## 1.6 Compare Characters
   Service Contract Name:
-   * Service Contract Name: CompareCharacter which takes in a character
+   * CompareCharacter which takes in a character
 
   Pre-conditions:
   * The user must be a registered user.
@@ -138,7 +138,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 ## 1.7 Get FeedBack
 
   Service Contract Name:
-   * Service Contract Name: getFeedback, returns the rating of the evaluated image 
+   * getFeedback, returns the rating of the evaluated image 
 
   Pre-conditions:
   * Image should be evaluated
@@ -173,7 +173,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 ## 1.9 Report Score
 
   Service Contract Name:
-   * Service Contract Name:  reports the score of the image back to the associated image.
+   * Reports the score of the image back to the associated image.
 
   Pre-conditions:
   * Receives a proficiency score and reports that score back to the associated image
