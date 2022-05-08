@@ -116,6 +116,112 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * The user has logged into the app and is on the homepage, the user taps one of the characters suggested in order to practise that 
     character, at that moment she/he is given the ability to upload an image of that character.
 
+## 1.6 Compare Characters
+  Service Contract Name:
+   * Service Contract Name: CompareCharacter which takes in a character
+
+  Pre-conditions:
+  * The user must be a registered user.
+  * The user must have already uploaded an image.
+  * The image must have already passed through an isolated character if it is not a single character.
+
+  Post-conditions:
+  * The function must return the proficiency score
+  * Then pass that into the report score.
+
+  Actors:
+  * AI
+
+  Scenario:
+  * The user uploads the image and the AI compares the whole character to the saved character to check how accurate the character is.
+
+## 1.7 Get FeedBack
+
+  Service Contract Name:
+   * Service Contract Name: getFeedback, returns the rating of the evaluated image 
+
+  Pre-conditions:
+  * Image should be evaluated
+
+  Post-conditions:
+  * If an image is evaluated, it gets the feedback for the image that was evaluated.
+  * If an image is not evaluated, nothing happens
+
+  Actors:
+  * User
+
+  Scenario:
+  * The user will upload an image which will then be evaluated and the rating/score of how well the character was written will be received as feedback.
+
+## 1.8 Compare Strokes
+  Service Contract Name:
+   * CompareStroke, which takes in a stroke
+
+  Pre-conditions:
+  * An image should be uploaded that is currently being evaluated.
+  * The character from the uploaded image needs to be isolated.
+
+  Post-conditions:
+  * A proficiency score will be compiled based on the relationships of the strokes and their accuracy compared to the ones stored in the database.
+
+  Actors:
+  * AI
+
+  Scenario:
+  * The user uploads an image, and then the character from the image is isolated. Once the character is isolated the AI will compare the strokes of the isolated character with the strokes stored and give a score on the accuracy.
+ 
+## 1.9 Report Score
+
+  Service Contract Name:
+   * Service Contract Name:  reports the score of the image back to the associated image.
+
+  Pre-conditions:
+  * Receives a proficiency score and reports that score back to the associated image
+
+  Post-conditions:
+  * A rating is returned of the image.
+
+  Actors:
+  * System
+
+  Scenario:
+  * The report score function is called to compare characters once a character has been compared to the actual one stored in the storage service. Once it is called it returns a rating to the associated image.
+
+## 1.10 Detect Stroke
+
+  Service Contract Name:
+   * 
+
+  Pre-conditions:
+  * 
+
+  Post-conditions:
+  * 
+
+  Actors:
+  * 
+
+  Scenario:
+  * 
+
+## 1.11 Isolate Character
+
+  Service Contract Name:
+   * Takes an image with a sentence and isolates the different characters to compare them.
+
+  Pre-conditions:
+  * Uploaded image
+
+  Post-conditions:
+  * Identified character
+
+  Actors:
+  * User's input is isolated for the AI to use 
+
+  Scenario:
+  * 
+
+
 # Class diagram
 ![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
 
