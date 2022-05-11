@@ -190,19 +190,20 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 ## 1.10 Detect Stroke
 
   Service Contract Name:
-   * 
+  * DetectStroke, detects which stroke it is supposed to be based on the character that has been identified
+
 
   Pre-conditions:
-  * 
+  * Receives an isolated character and evaluates the individual strokes 
 
   Post-conditions:
-  * 
+  * Returns the strokes that the character is made up of
 
   Actors:
-  * 
+  * AI
 
   Scenario:
-  * 
+  * A character is passed in and it’s individual strokes are compared to those of the actual character it is associated with in the database
 
 ## 1.11 Isolate Character
 
