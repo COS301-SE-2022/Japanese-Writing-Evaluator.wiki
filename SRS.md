@@ -294,6 +294,7 @@ Service Contract Name:
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
 
 # Usecase Diagram
-![UseCase Diagram](https://user-images.githubusercontent.com/100767058/167320430-2b63cc55-5e93-4aca-9112-2ae7ea2e2f1d.png)
+![jwe](https://user-images.githubusercontent.com/73443014/168132512-4a9ea070-d278-49d4-93e8-c123a0a86c0f.png)
+
 
 
