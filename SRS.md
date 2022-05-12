@@ -18,10 +18,7 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * When a user logins a token is generated.
   * The user should be able to register and/or log in.
   * Allow users to reset their passwords.
-
-* The system will ensure to identify the appropriate writing styles within the Japanese language:
-  * Must work for the hiragana alphabet. It can be limited to a small set of characters.
-  * Let it work for katakana and a few kanji.
+  
 
 * The AI will be able to evaluate the image the user uploaded:
   * The uploaded symbol should be evaluated by detecting the strokes in the image. 
@@ -31,6 +28,8 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * The software should detect a character of an uploaded image without specifying what character it is supposed to be.
   * Identifying the writing style based on the uploaded image.
   * Able to evaluate if the image uploaded is acceptable in order to assess.
+  * Must work for the hiragana alphabet. It can be limited to a small set of characters.
+  * Let it work for katakana and a few kanji.
 
 * The system will give the user feedback based on the evaluation done by the AI:
   * Show how the strokes can be adjusted to score better.
