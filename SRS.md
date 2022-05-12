@@ -293,9 +293,11 @@ Service Contract Name:
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
 
-# Usecase Diagram
+# Use Case Diagram
 ![Use Case Diagram2](https://user-images.githubusercontent.com/73443014/168133342-7e6a0cd1-7e5e-4257-ad06-88ff12e07d0a.png)
 
+# Trace-ability matrix
 
+![image](https://user-images.githubusercontent.com/73443014/168174528-7d7ec519-a327-482a-9c23-caa8563bb56e.png)
 
 
