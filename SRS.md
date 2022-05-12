@@ -11,29 +11,29 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
 
 # Functional requirements
 
-* The user should be able to upload an image of a written symbol.
-* Suggestions on symbols the user could attempt
+* R1: The user should be able to upload an image of a written symbol.
+* R2: Suggestions on symbols the user could attempt
 
-* The system will implement authentication:
-  * When a user logins a token is generated.
-  * The user should be able to register and/or log in.
-  * Allow users to reset their passwords.
+* R3: The system will implement authentication:
+  * R3.1: When a user logins a token is generated.
+  * R3.2: The user should be able to register and/or log in.
+  * R3.3: Allow users to reset their passwords.
   
 
-* The AI will be able to evaluate the image the user uploaded:
-  * The uploaded symbol should be evaluated by detecting the strokes in the image. 
-  * Various strokes must be matched against their counterparts in the image.
-  * The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
-  * Highlight which strokes and relations do not match precisely by comparing them to that of the database.
-  * The software should detect a character of an uploaded image without specifying what character it is supposed to be.
-  * Identifying the writing style based on the uploaded image.
-  * Able to evaluate if the image uploaded is acceptable in order to assess.
-  * Must work for the hiragana alphabet. It can be limited to a small set of characters.
-  * Let it work for katakana and a few kanji.
+* R4: The AI will be able to evaluate the image the user uploaded:
+  * R4.1: The uploaded symbol should be evaluated by detecting the strokes in the image. 
+  * R4.2: Various strokes must be matched against their counterparts in the image.
+  * R4.3: The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
+  * R4.4: Highlight which strokes and relations do not match precisely by comparing them to that of the database.
+  * R4.5: The software should detect a character of an uploaded image without specifying what character it is supposed to be.
+  * R4.6: Identifying the writing style based on the uploaded image.
+  * R4.7: Able to evaluate if the image uploaded is acceptable in order to assess.
+  * R4.8: Must work for the hiragana alphabet. It can be limited to a small set of characters.
+  * R4.9: Let it work for katakana and a few kanji.
 
-* The system will give the user feedback based on the evaluation done by the AI:
-  * Show how the strokes can be adjusted to score better.
-  * The image and score will be stored to track progress.
+* R5: The system will give the user feedback based on the evaluation done by the AI:
+  * R5.1: Show how the strokes can be adjusted to score better.
+  * R5.2: The image and score will be stored to track progress.
 
 
 # Service Contracts
