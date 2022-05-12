@@ -205,7 +205,25 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   Scenario:
   * A character is passed in and it’s individual strokes are compared to those of the actual character it is associated with in the database
 
-## 1.11 Isolate Character
+## 1.11 View Average Score 
+
+  Service Contract Name:
+  * The average score is calculated and displayed to the user
+
+
+  Pre-conditions:
+  * None 
+
+  Post-conditions:
+  * the user views their score
+
+  Actors:
+  * Calculate and return average score
+
+  Scenario:
+  * The user will be able to see their overall average score on their progress report
+
+## 1.12 Isolate Character
 
   Service Contract Name:
    * Takes an image with a sentence and isolates the different characters to compare them.
@@ -220,7 +238,25 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * User's input is isolated for the AI to use 
 
   Scenario:
-  * 
+  * The user will be able to see their overall average score on their progress report
+
+
+## 1.13 Identify character:
+Service Contract Name:
+   * The users input is compared to the character 
+
+  Pre-conditions:
+  * Image
+  
+  Post-conditions:
+  * Returns which character is being compared
+
+
+  Actors:
+  * AI
+
+  Scenario:
+  * When the user uploads an image it will recognise which character they uploaded
 
 
 # Class diagram
