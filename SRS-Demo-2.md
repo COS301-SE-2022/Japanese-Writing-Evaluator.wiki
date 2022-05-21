@@ -1,0 +1,303 @@
+# Introduction
+This is a comprehensive overview of the SRS (System Requirement Specification) document which specifies the current established functional and non-functional requirements of the Japanese Writing Evaluator System. For this system our objective and vision is to create a cross platform ionic app. This app needs to be able to allow users to upload images of symbols/words/sentences to the system and get evaluated on it. This will give the user an idea of how efficient they are in writing Japanese.
+
+
+# Description
+The system should allow the user to log into the system using their own credentials and it should match the user to existing users in the database, if the user is not recognized it should allow them to register their profile. Once a user is logged in it should allow them to upload an image of a symbol/word/sentence that they have written and detect which symbol it is supposed to be, the writing style (Kanji, Katakana or Hiragana), compare strokes and give the user points of improvement on the symbol(s) with a score of how well their symbol(s) matches the actual one. The system should also allow users to log out or either remember their credentials and keep them logged in after they have stopped using the app.
+
+# User characteristics
+
+The intended users of JWE will be learners of the Japanese language.Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have the competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system.The age range should be from 6+ years of age. No, IT expertise or experience is required. 
+
+# Functional requirements
+
+* R1: The user should be able to upload an image of a written symbol.
+* R2: Suggestions on symbols the user could attempt
+
+* R3: The system will implement authentication:
+  * R3.1: When a user logins a token is generated.
+  * R3.2: The user should be able to register and/or log in.
+  * R3.3: Allow users to reset their passwords.
+  
+
+* R4: The AI will be able to evaluate the image the user uploaded:
+  * R4.1: The uploaded symbol should be evaluated by detecting the strokes in the image. 
+  * R4.2: Various strokes must be matched against their counterparts in the image.
+  * R4.3: The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
+  * R4.4: Highlight which strokes and relations do not match precisely by comparing them to that of the database.
+  * R4.5: The software should detect a character of an uploaded image without specifying what character it is supposed to be.
+  * R4.6: Identifying the writing style based on the uploaded image.
+  * R4.7: Able to evaluate if the image uploaded is acceptable in order to assess.
+  * R4.8: Must work for the hiragana alphabet. It can be limited to a small set of characters.
+  * R4.9: Let it work for katakana and a few kanji.
+
+* R5: The system will give the user feedback based on the evaluation done by the AI:
+  * R5.1: Show how the strokes can be adjusted to score better.
+  * R5.2: The image and score will be stored to track progress.
+
+
+# Service Contracts
+
+## 1.1 Login
+**Service Contract Name:**
+*  Login which takes in the user email and password. 
+  
+**Pre-conditions:**
+* The user must be a registered user.
+* A valid email address and password must be provided.
+  
+**Post-conditions:**
+* The user will be signed into the system and navigated to the main/landing page.
+  
+**Actors:**
+* The User is the client of the system.
+  
+**Scenario:**
+* The user is on the login page and wants access to the system they pass in their information. That information is verified by the system and grants or denies access.
+
+## 1.2 SignUp
+**Service Contract Name:**
+   * SignUp which takes in the user information(name, password and email and then creates a user
+  
+**Pre-conditions:**
+   * The user must not be a registered user.
+  
+**Post-conditions:**
+   * A verified user must be created.
+   * The user will be navigated to the signup page.
+  
+**Actors:**
+   * The User is the client of the system.
+
+**Scenario:**
+   * The user wants to have access to the system but is not registered/verified they go to the signup page and they can register. 
+
+## 1.3 Upload Image
+  Service Contract Name:
+   * UploadImage, which is supposed to take in an image and upload it to the storage service
+
+  Pre-conditions:
+   * The parameter that is required is an image that must be added to the storage service
+
+  Post-conditions:
+   * An image is added to the storage service and in the database, the path to it is associated with the specific user
+
+  Actors:
+   * User
+
+  Scenario:
+   * The upload image function is called and an image is passed in and stored
+
+## 1.4 Forgotten Password
+  Service Contract Name:**
+   *  Forget password which takes in the user verified email and the new password.
+
+**Pre-conditions:**
+   * The user must be a registered user with a verified email.
+
+**Post-conditions:**
+   * The password of the user is changed.
+   * The user is navigated to the login page.
+
+**Actors:**
+   * User as the client to the system.
+
+**Scenario:
+   * When a registered user forgets their password and wants to access the system they click the forgot password and they are sent an email with the link to the forgot password page. They then can change their password and now with their new password they can access the system.
+
+## 1.5 Suggest Characters
+  Service Contract Name:
+   * SuggestChar which is supposed to display possible images that the user could possibly practise.
+
+  Pre-conditions:
+  * Each character is already stored within a database.
+
+  Post-conditions:
+  * The user can upload an image of the suggested character
+
+  Actors:
+  * Both the user as a client and the system
+
+  Scenario:
+  * The user has logged into the app and is on the homepage, the user taps one of the characters suggested in order to practise that 
+    character, at that moment she/he is given the ability to upload an image of that character.
+
+## 1.6 Compare Characters
+  Service Contract Name:
+   * CompareCharacter which takes in a character
+
+  Pre-conditions:
+  * The user must be a registered user.
+  * The user must have already uploaded an image.
+  * The image must have already passed through an isolated character if it is not a single character.
+
+  Post-conditions:
+  * The function must return the proficiency score
+  * Then pass that into the report score.
+
+  Actors:
+  * AI
+
+  Scenario:
+  * The user uploads the image and the AI compares the whole character to the saved character to check how accurate the character is.
+
+## 1.7 Get FeedBack
+
+  Service Contract Name:
+   * getFeedback, returns the rating of the evaluated image 
+
+  Pre-conditions:
+  * Image should be evaluated
+
+  Post-conditions:
+  * If an image is evaluated, it gets the feedback for the image that was evaluated.
+  * If an image is not evaluated, nothing happens
+
+  Actors:
+  * User
+
+  Scenario:
+  * The user will upload an image which will then be evaluated and the rating/score of how well the character was written will be received as feedback.
+
+## 1.8 Compare Strokes
+  Service Contract Name:
+   * CompareStroke, which takes in a stroke
+
+  Pre-conditions:
+  * An image should be uploaded that is currently being evaluated.
+  * The character from the uploaded image needs to be isolated.
+
+  Post-conditions:
+  * A proficiency score will be compiled based on the relationships of the strokes and their accuracy compared to the ones stored in the database.
+
+  Actors:
+  * AI
+
+  Scenario:
+  * The user uploads an image, and then the character from the image is isolated. Once the character is isolated the AI will compare the strokes of the isolated character with the strokes stored and give a score on the accuracy.
+ 
+## 1.9 Report Score
+
+  Service Contract Name:
+   * Reports the score of the image back to the associated image.
+
+  Pre-conditions:
+  * Receives a proficiency score and reports that score back to the associated image
+
+  Post-conditions:
+  * A rating is returned of the image.
+
+  Actors:
+  * System
+
+  Scenario:
+  * The report score function is called to compare characters once a character has been compared to the actual one stored in the storage service. Once it is called it returns a rating to the associated image.
+
+## 1.10 Detect Stroke
+
+  Service Contract Name:
+  * DetectStroke, detects which stroke it is supposed to be based on the character that has been identified
+
+
+  Pre-conditions:
+  * Receives an isolated character and evaluates the individual strokes 
+
+  Post-conditions:
+  * Returns the strokes that the character is made up of
+
+  Actors:
+  * AI
+
+  Scenario:
+  * A character is passed in and it’s individual strokes are compared to those of the actual character it is associated with in the database
+
+## 1.11 View Average Score 
+
+  Service Contract Name:
+  * The average score is calculated and displayed to the user
+
+
+  Pre-conditions:
+  * None 
+
+  Post-conditions:
+  * the user views their score
+
+  Actors:
+  * Calculate and return average score
+
+  Scenario:
+  * The user will be able to see their overall average score on their progress report
+
+## 1.12 Isolate Character
+
+  Service Contract Name:
+   * Takes an image with a sentence and isolates the different characters to compare them.
+
+  Pre-conditions:
+  * Uploaded image
+
+  Post-conditions:
+  * Identified character
+
+  Actors:
+  * User's input is isolated for the AI to use 
+
+  Scenario:
+  * The user will be able to see their overall average score on their progress report
+
+
+## 1.13 Identify character:
+Service Contract Name:
+   * The users input is compared to the character 
+
+  Pre-conditions:
+  * Image
+  
+  Post-conditions:
+  * Returns which character is being compared
+
+
+  Actors:
+  * AI
+
+  Scenario:
+  * When the user uploads an image it will recognise which character they uploaded
+
+
+# Class diagram
+![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
+
+### Quality requirements
+
+* Reliability:
+> In terms of reliability the user obviously expects the system to be reliable when giving feedback, thus the AI we create will have a high accuracy rate.
+* Availability:
+> For any system availability is important because what is the point of the system if it is not always available.
+> We plan to have the system available 95% of the time.
+> We hope to also host the system with a third party that has multiple servers so that if one is down the is always back up also.
+* Scalability:
+
+
+> The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable and can be used by multiple clients at a time.
+* Usability:
+> We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
+> We plan to achieve this by creating a UI that is easy to use and very functional.
+* Security:
+> In terms of security the system does not have a lot of sensitive information thus integrity is not prioritised, however, we can practise it in the sense of protecting user login information.
+> It is However very important to secure the system as a whole. The low coupling of the system adds a layer of security in that corrupting a part of the system will not affect the system as a whole.
+> We also plan to use prepared statements to prevent SQL injection.
+* MAINTAINABILITY:
+> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily.
+* Reusability:
+ > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
+ > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
+
+# Use Case Diagram
+![Use Case Diagram2](https://user-images.githubusercontent.com/73443014/168133342-7e6a0cd1-7e5e-4257-ad06-88ff12e07d0a.png)
+
+# Trace-ability matrix
+
+![image](https://user-images.githubusercontent.com/73443014/168174528-7d7ec519-a327-482a-9c23-caa8563bb56e.png)
+
+
