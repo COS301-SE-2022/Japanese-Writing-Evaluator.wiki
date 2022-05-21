@@ -301,7 +301,7 @@ Service Contract Name:
 ![image](https://user-images.githubusercontent.com/73443014/168174528-7d7ec519-a327-482a-9c23-caa8563bb56e.png)
 
 # Architectural System Design
-##Architectural design strategy
+## Architectural design strategy
 ## Architectural styles
 
 
