@@ -7,7 +7,7 @@ The system should allow the user to log into the system using their own credenti
 
 # User characteristics
 
-The intended users of JWE will be learners of the Japanese language.Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have the competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system.The age range should be from 6+ years of age. No, IT expertise or experience is required. 
+The intended users of JWE will be learners of the Japanese language. Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have a competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system. The age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
 # Functional requirements
 
@@ -31,9 +31,12 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * R4.8: Must work for the hiragana alphabet. It can be limited to a small set of characters.
   * R4.9: Let it work for katakana and a few kanji.
 
-* R5: The system will give the user feedback based on the evaluation done by the AI:
+* R5: The system will give the user feedback:
   * R5.1: Show how the strokes can be adjusted to score better.
   * R5.2: The image and score will be stored to track progress.
+  * R5.3: Send a weekly email to the user entailing their progress over the week.
+
+* R6: Adapt the homepage to display characters that are specifically requested for practice.
 
 # User Stories
 
