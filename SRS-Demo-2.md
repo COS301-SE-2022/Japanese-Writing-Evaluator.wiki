@@ -35,6 +35,25 @@ The intended users of JWE will be learners of the Japanese language.Foreigners w
   * R5.1: Show how the strokes can be adjusted to score better.
   * R5.2: The image and score will be stored to track progress.
 
+# User Stories
+
+## Forgot Password:
+In the event that the user has forgotten their password, they can click the forgot password link where they will be redirected to the forgot password page. Here they will enter their email, if the email is valid we will send them a link to reset the password.  When they click the link they will be directed to the reset password page where they will be able to enter a new password and reenter the new password in the next tab. If the password is strong the reset will be successful.
+
+## Login:
+On the login page, the user is given the option to log in with a valid email and password. Once entered they click on login and on successful login they will be redirected to the home page, otherwise if one of the credentials is invalid the incorrect one will then be highlighted and the user will have to enter valid credentials and try again.
+
+## Signup:
+The user will click the Signup link and the user will be redirected to the SignUp page, the user will then be prompted to enter valid credentials (username, email password). The user will then click the Signup button. On successful registration, the user will be redirected to the login page. If the user already exists a notification will notify the user and then they will have the ability to click the back button to return to the login page. If the user entered invalid credentials the user will be informed by a display of red text underneath the input box where invalid details were entered.
+
+## Upload image: 
+The user will click on the try button and the user will be redirected to the upload page. The user will then click on “Choose image” and select the image that they would like to be tested. The user then clicks the “Evaluate” button. A pop up will then display the user score for that upload.
+ 
+## Check Progress:
+When clicking on the progress button it will redirect the user to the progress page where they will view the progress of the characters that they have practised over time. When the user clicks on the progress of a specific character, a popup will appear with more details of the specific character's progress as a line graph, the line graph will show progress per 10 images.
+ 
+## Dropdown Option:
+The user will have the option to click a dropdown on the home page, a menu will then be displayed giving the user options to choose which alphabet (Hiragana, Kanji, Katakana) they would like to practise. When they select the option that they desire, the home page will display characters that they could practise within that specific writing style.
 
 # Service Contracts
 
