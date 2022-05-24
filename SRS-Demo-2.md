@@ -288,7 +288,8 @@ Service Contract Name:
 
 
 # Class diagram
-![JWE domain model (4)](https://user-images.githubusercontent.com/49733146/166442707-335cfab9-4098-47db-b64d-523367955551.jpg)
+![WhatsApp Image 2022-05-24 at 3 27 01 PM](https://user-images.githubusercontent.com/73443014/170047541-234de75a-a5dd-45ec-a45d-288659b8218c.jpeg)
+
 
 ### Quality requirements
 
