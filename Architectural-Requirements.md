@@ -11,7 +11,8 @@ The multitier architecture will be implemented for the entire system. Multitier 
 ### Saga
 
 ## Architectural quality requirements
-### Availability - The system will be implemented with an uptime of 95%. The importance of this requirement is to ensure that the system will always be accessible for the user to use.
+### Availability 
+The system will be implemented with an uptime of 95%. The importance of this requirement is to ensure that the system will always be accessible for the user to use.
 
 ### Reliability
 ### Performance
