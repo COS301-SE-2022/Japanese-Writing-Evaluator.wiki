@@ -9,8 +9,8 @@ The system should allow the user to log into the system using their own credenti
 
 The user should be someone who is interested in learning Japanese. The user should be able to use a smart device. The user should have access to the internet to either  be able to download the application or use the website. 
 Admin: 
-A person who manages the JWE platform.
-A person who can manage users 
+* A person who manages the JWE platform.
+* A person who can manage users 
 A person who can manage JWE 
 A person who can help users with functionality and understands what JWE does. 
 
