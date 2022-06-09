@@ -7,7 +7,18 @@ The system should allow the user to log into the system using their own credenti
 
 # User characteristics
 
-The intended users of JWE will be learners of the Japanese language. Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have a competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system. The age range should be from 6+ years of age. No, IT expertise or experience is required. 
+The user should be someone who is interested in learning Japanese. The user should be able to use a smart device. The user should have access to the internet to either  be able to download the application or use the website. 
+Admin: 
+A person who manages the JWE platform.
+A person who can manage users 
+A person who can manage JWE 
+A person who can help users with functionality and understands what JWE does. 
+
+User 
+A person who wants to learn [insert alphabets]
+A person who can upload an image and or take a picture 
+A person who can grant access to their storage and camera (??)
+
 
 # Functional requirements
 
