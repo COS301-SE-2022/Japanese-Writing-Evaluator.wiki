@@ -9,6 +9,9 @@ The system should allow the user to log into the system using their own credenti
 
 The intended users of JWE will be learners of the Japanese language.Foreigners who can understand, read and legibly write in Japanese have a competitive business advantage over others. Our users will be foreigners looking to learn to have the competitive edge in the workforce. Their educational level should be that the user can write Japanese at a basic level. The technical skills of the user should consist of uploading pictures onto the system.The age range should be from 6+ years of age. No, IT expertise or experience is required. 
 
+# User Manual
+[User Manual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/8874527/User.Manual.pdf)
+
 # Functional requirements
 
 * R1: The user should be able to upload an image of a written symbol.
