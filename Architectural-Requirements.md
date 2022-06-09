@@ -1,7 +1,6 @@
-# Architectural Requirements 
 ## Architectural design strategy
-###Strategy: Design based on quality requirements
-###Reason: 
+### Strategy: Design based on quality requirements
+### Reason: 
 
 ## Architectural styles
 ## Architectural quality requirements
