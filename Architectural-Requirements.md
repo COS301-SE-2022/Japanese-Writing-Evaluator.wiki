@@ -1,5 +1,6 @@
 ## Architectural design strategy
 Strategy: design based on quality requirements
+
 Reason: Our strategy emphasizes the importance of the system's quality requirement. This strategy ensures that at the end of the project we will deliver a system that upholds our quality requirements thus guaranteeing that the system operates as expected. Based on the nature of our project delivering our requirements will ensure customer satisfaction and loyalty  which is how we describe a successful app. 
 
 ## Architectural styles
