@@ -37,14 +37,25 @@ The system will be implemented with an uptime of 95%. The importance of this req
 
 * Cons
   * Debugging is tiresome since error messages are not clear.
-  * The framework specializes in app development thus making it limited as it can not be used for other forms of development such as gaming.
+  * The framework specialises in app development thus making it limited as it can not be used for other forms of development such as gaming.
   * The more complex an application becomes the slower it will perform.
   * Its performance is slightly less compare to native apps as it is hybrid.
 
 * How  it fits in with our current architecture
 
 * The reason we chose ionic angular compare to other versions (Vue and React)
-### Flask
+### Flask 
+    * Overview - Flask is an open source python lightweight  micro framework which was formed for a faster and easier use, and also has the ability to scale up to complex applications
+    * Pros : 
+             * The learning curve is smaller 
+             * There is lengthy  documentation to aid us as we grow the application and add functionality 
+             * It is scalable and flexible 
+             * It has integrated unit test support 
+     * Cons : 
+              * Over time it does become costly with maintenance, it becomes difficult to support the technologies. 
+* In conclusion we chose Flask because of the time constraint we had and the framework is easy to learn as we go. The scalability helps us as it is easy to build a web application quickly. Its simplicity of use and few dependencies enable it to run smoothly even as it scales up and up. 
+
+
 
 ### PostgreSQL
 
