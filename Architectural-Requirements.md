@@ -8,6 +8,9 @@ Reason: Our strategy emphasizes the importance of the system's quality requireme
 The multitier architecture will be implemented for the entire system. Multitier by nature implements low-coupling which serves our quality requirements. Low-coupling provides maintainability since each layer is encapsulated therefore any modification within one layer will not affect another. The workload of the system distributed by the different layers of the system thus ensuring better performance. Lastly, because of low-coupling if one node is down within the architecture it will not affect another hence enforcing availability.
 
 ### Component-based
+The component based architecture was chosen for our presentation layer within the multi-tier architecture. With component based architecture, the system is divided into components which communicate with each other when sharing a service or any functionality. We divided our pages within our frontend into components for example, one of the components would be upload page, which encapsulates the uploading functionality of the system.
+This architecture satisfies reusability because every component created in the system can be used again within another subsystem of our system if need be.
+The architecture also satisfies maintainability in the sense that every component can be fixed or updated without affecting the system as a whole or any other component.
 
 ### Saga
 
@@ -16,6 +19,9 @@ The multitier architecture will be implemented for the entire system. Multitier 
 The system will be implemented with an uptime of 95%. The importance of this requirement is to ensure that the system will always be accessible for the user to use.
 
 ### Reliability
+Our system is an education based system therefore our character recognition should have a high accuracy rate of 95% for each character the user uploads.
+The feedback received from the AI on the character that is being practiced by the user should be accurate.
+
 ### Performance
 ### Maintainability 
 ### Reusability
