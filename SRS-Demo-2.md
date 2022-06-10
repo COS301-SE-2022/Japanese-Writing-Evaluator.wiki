@@ -16,9 +16,9 @@ The user should be someone who is interested in learning Japanese. The user shou
 
 
 * User 
-* A person who wants to learn [insert alphabets]
+* A person who wants to learn the different writing styles
 * A person who can upload an image and or take a picture 
-* A person who can grant access to their storage and camera (??)
+* A person who can grant access to their storage and camera 
 
 # User manual 
 [User Manual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/8875002/User.Manual.pdf)
