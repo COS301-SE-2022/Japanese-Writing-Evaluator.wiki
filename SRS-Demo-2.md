@@ -12,10 +12,7 @@ The user should be someone who is interested in learning Japanese. The user shou
 * A person who manages the JWE platform.
 * A person who can manage users 
 * A person who can manage JWE 
-* A person who can help users with functionality and understands what JWE does. 
-
-# User manual 
-[User Manual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/8875002/User.Manual.pdf)
+* A person who can help users with functionality and understands what JWE does.
 
 
 * User 
