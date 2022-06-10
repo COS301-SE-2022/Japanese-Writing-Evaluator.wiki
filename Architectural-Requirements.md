@@ -5,7 +5,7 @@ Reason: Our strategy emphasizes the importance of the system's quality requireme
 
 ## Architectural styles
 ### Multitier
-The multitier architecture will be implemented for the entire system. Multitier by nature implements low-coupling which serves our quality requirements. Low-coupling provides maintainability since each layer is encapsulated therefore any modification within one layer will not affect another. The architecture also upholds reusability since each layer is independent, a tier can be reused for the implementation of a another system or subsystem. The workload of the system distributed by the different layers of the system thus ensuring better performance. Lastly, because of low-coupling if one node is down within the architecture it will not another hence enforcing availability.
+The multitier architecture will be implemented for the entire system. Multitier by nature implements low-coupling which serves our quality requirements. Low-coupling provides maintainability since each layer is encapsulated therefore any modification within one layer will not affect another. The workload of the system distributed by the different layers of the system thus ensuring better performance. Lastly, because of low-coupling if one node is down within the architecture it will not another hence enforcing availability.
 
 ### Component-based
 
