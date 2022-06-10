@@ -16,7 +16,7 @@ The user should be someone who is interested in learning Japanese. The user shou
 
 
 * User 
-* A person who wants to learn the different writing styles
+* A person who wants to learn the different Japanese writing styles
 * A person who can upload an image and or take a picture 
 * A person who can grant access to their storage and camera 
 
