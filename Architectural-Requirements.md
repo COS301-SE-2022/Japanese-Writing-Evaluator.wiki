@@ -47,9 +47,12 @@ The feedback received from the AI on the character that is being practiced by th
   * The more complex an application becomes the slower it will perform.
   * Its performance is slightly less compare to native apps as it is hybrid.
 
-* How  it fits in with our current architecture
+* How  it fits in with our current architecture     
+AngualrJS uses components within itself, that are used for each page, this makes it easier to choose angularjs for frontend technology because it corresponds with the component-based architecture that we are using in the presentation layer of our system
 
-* The reason we chose ionic angular compare to other versions (Vue and React)
+* The reason we chose ionic angular compare to other versions (Vue and React)     
+Angular uses two-way binding which ensures that data is always in sync within the system and also ensures data reliability. On the other hand React only uses one-way binding
+Angular is a  fully-fledged framework therefore it will be easier to work with if our system becomes more complex
 
 ### Flask 
 * Overview - Flask is an open source python lightweight  micro framework which was formed for a faster and easier use, and also has the ability to scale up to complex applications
