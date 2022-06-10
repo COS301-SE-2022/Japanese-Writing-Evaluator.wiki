@@ -331,8 +331,9 @@ Service Contract Name:
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
 
 # Use Case Diagram
+## change Display Character
 ![change_display_char](https://user-images.githubusercontent.com/73443014/172984947-3b769fd7-fbd6-4234-a7e0-03bd7b34ad24.png)
-![SuggestCharecter](https://user-images.githubusercontent.com/73443014/172984954-d8896a75-647f-4746-aa5b-8f5ec55c0fa4.png)
+## UploadImage
 ![UploadImage](https://user-images.githubusercontent.com/73443014/172984957-55f59a5c-6ac8-4d20-91ad-5c2a2fd84021.png)
 
 
