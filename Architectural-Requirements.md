@@ -45,15 +45,16 @@ The system will be implemented with an uptime of 95%. The importance of this req
 
 * The reason we chose ionic angular compare to other versions (Vue and React)
 ### Flask 
-    * Overview - Flask is an open source python lightweight  micro framework which was formed for a faster and easier use, and also has the ability to scale up to complex applications
-    * Pros : 
-             * The learning curve is smaller 
-             * There is lengthy  documentation to aid us as we grow the application and add functionality 
-             * It is scalable and flexible 
-             * It has integrated unit test support 
-     * Cons : 
-              * Over time it does become costly with maintenance, it becomes difficult to support the technologies. 
-* In conclusion we chose Flask because of the time constraint we had and the framework is easy to learn as we go. The scalability helps us as it is easy to build a web application quickly. Its simplicity of use and few dependencies enable it to run smoothly even as it scales up and up. 
+* Overview - Flask is an open source python lightweight  micro framework which was formed for a faster and easier use, and also has the ability to scale up to complex applications
+* Pros : 
+       * The learning curve is smaller 
+       * There is lengthy  documentation to aid us as we grow the application and add functionality 
+       * It is scalable and flexible 
+       * It has integrated unit test support 
+     
+* Cons : 
+       * Over time it does become costly with maintenance, it becomes difficult to support the technologies. 
+       * In conclusion we chose Flask because of the time constraint we had and the framework is easy to learn as we go. The scalability helps us as it is easy to build a web application quickly. Its simplicity of use and few dependencies enable it to run smoothly even as it scales up and up. 
 
 
 
