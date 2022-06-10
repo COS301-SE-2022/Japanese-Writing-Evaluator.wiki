@@ -72,3 +72,16 @@ Angular is a  fully-fledged framework therefore it will be easier to work with i
 ### PostgreSQL
 
 ### Firebase
+Overview - Firebase is an app development platform which assists the developers in growing and building app which can also help in cross platform development. It includes an array of functionality from google cloud storage, databases and also built in functions that can be run from the service itself.
+
+* Pros
+  * Scalable cloud storage which improves scalability of our app
+  * Fast development because of the pre-defined functionality
+  * Stores images in a storage bucket unlike needing to store in base64 in a database
+  * For the functionality we needed firebase provides free servicing
+  * Extensive documentation easing development
+
+* Cons
+  * Database has limited querying functionality
+  * Android centered with less support for IOS
+  * Vendor lock-in which applies to most BaaS systems
