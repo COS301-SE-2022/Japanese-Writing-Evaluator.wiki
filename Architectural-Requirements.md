@@ -12,7 +12,8 @@ The component based architecture was chosen for our presentation layer within th
 This architecture satisfies reusability because every component created in the system can be used again within another subsystem of our system if need be.
 The architecture also satisfies maintainability in the sense that every component can be fixed or updated without affecting the system as a whole or any other component.
 
-### Saga
+### Microservice
+For the Business Logic layer we decided to implement the microservice architecture. The main driving reason behind this was because of the loose coupling of the services, maintainability, and the scalability of its structure which would work to improve our other quality requirements. The database implements a database per service pattern. Using this pattern as a result enforces the need for communication between services to maintain data consistency across them, this is overcome with the use of the saga pattern. The saga pattern employs a messaging system which would take in the current service which is to be executed and add it to the event bus, the event bus then executes on the related services and returns a response to the origin service which influences its process
 
 ## Architectural quality requirements
 ### Availability 
