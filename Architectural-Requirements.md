@@ -24,6 +24,7 @@ Our system is an education based system therefore our character recognition shou
 The feedback received from the AI on the character that is being practiced by the user should be accurate.
 
 ### Performance
+Our system is built on  loose coupling  such that if the circumstances change the system is able to handle such and carry out what is required of us. 
 ### Maintainability 
 ### Reusability
 
