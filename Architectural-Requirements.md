@@ -86,3 +86,5 @@ Overview - Firebase is an app development platform which assists the developers 
   * Database has limited querying functionality
   * Android centered with less support for IOS
   * Vendor lock-in which applies to most BaaS systems
+
+The reason why we decided to use Firebase is because it works well with web apps, and for the functionality we needed it for it provides free service unlike its competitors. It's storage, which is the main functionality we are using it for, is scalable which also reflects on our app.
