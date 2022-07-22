@@ -44,6 +44,7 @@ The user should be someone who is interested in learning Japanese. The user shou
   * R4.7: Able to evaluate if the image uploaded is acceptable in order to assess.
   * R4.8: Must work for the hiragana alphabet. It can be limited to a small set of characters.
   * R4.9: Let it work for katakana and a few kanji.
+  * R4.10: Various strokes must be matched against their counterparts in the image.
 
 * R5: The system will give the user feedback:
   * R5.1: Show how the strokes can be adjusted to score better.
