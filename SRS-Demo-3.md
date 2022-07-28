@@ -330,6 +330,8 @@ Service Contract Name:
 * Reusability:
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
+* Performance:
+ > 
 
 # Use Case Diagram
 ## Change Display Character
