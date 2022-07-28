@@ -29,7 +29,8 @@ Our system is built on  loose coupling  such that if the circumstances change th
 ### Scalability
 
 ## Architectural design & pattern
-![Architecture Diagram](https://user-images.githubusercontent.com/100767058/172958603-d4f09500-c3f2-4c6b-b578-1e842d95e655.jpg)
+![WhatsApp Image 2022-07-28 at 7 22 29 PM](https://user-images.githubusercontent.com/100767058/181604669-1acf4cda-5b87-42b7-a54a-823f44e23d3b.jpeg)
+
 
 ## Architectural constraints
 * Each part (frontend, backend, AI and database) that makes up the system must deployed separately. 
