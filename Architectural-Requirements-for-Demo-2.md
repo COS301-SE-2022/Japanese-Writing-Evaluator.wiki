@@ -25,8 +25,11 @@ The feedback received from the AI on the character that is being practiced by th
 
 ### Performance
 Our system is built on  loose coupling  such that if the circumstances change the system is able to handle such and carry out what is required of us. 
+
 ### Maintainability 
-### Reusability
+
+### Scalability
+Our system uses microservices for as our backend architecture thus allowing for higher scalability. Furthermore our front end also uses component base as an architecture thus further increasing our level of scalability. With how our system is structured we can easily add new features by adding a new microservice and component without disrupting the rest of the system. Thus, making it easy to increase our features in future. Our aim is for our system to be able to handle without failure 150 request at a time.
 
 ## Architectural design & pattern
 ![Architecture Diagram](https://user-images.githubusercontent.com/100767058/172958603-d4f09500-c3f2-4c6b-b578-1e842d95e655.jpg)
