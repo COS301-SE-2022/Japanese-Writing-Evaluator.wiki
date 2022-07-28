@@ -24,7 +24,7 @@ Our system is an education based system therefore our character recognition shou
 The feedback received from the AI on the character that is being practiced by the user should be accurate.
 
 ### Performance
-Our system is built on  loose coupling  such that if the circumstances change the system is able to handle such and carry out what is required of us. 
+Our system uses micro services which aids us by faster deployment and troubleshooting turnaround times. Micro serves ensure that we have faster innovation by improving software delivery speed.
 ### Maintainability 
 ### Scalability
 
