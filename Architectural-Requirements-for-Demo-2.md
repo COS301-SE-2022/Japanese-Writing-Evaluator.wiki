@@ -26,7 +26,8 @@ The feedback received from the AI on the character that is being practiced by th
 ### Performance
 Our system is built on  loose coupling  such that if the circumstances change the system is able to handle such and carry out what is required of us. 
 
-### Maintainability 
+### Maintainability
+Our system's architecture is based on the n-tier architecture which encourages low coupling, this makes our system easy to maintain the system as a whole when there are issues. Within the presentation layer we use component-based architecture which makes it easy to update or fix a component without affecting any other component
 
 ### Scalability
 Our system uses microservices for as our backend architecture thus allowing for higher scalability. Furthermore our front end also uses component base as an architecture thus further increasing our level of scalability. With how our system is structured we can easily add new features by adding a new microservice and component without disrupting the rest of the system. Thus, making it easy to increase our features in future. Our aim is for our system to be able to handle without failure 150 request at a time.
