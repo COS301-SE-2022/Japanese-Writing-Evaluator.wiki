@@ -154,18 +154,17 @@ After you have completed all installation steps, you can do the following:
 
 ### Production mode: 
 
-* **Frontend: **
+* **Frontend:**
   * **Android:**
     * ionic cordova run android --device 
     * This will produce a debug build of your app, both in terms of Android and Ionic’s code
-
-  * **IOS : **
+* **IOS **
     * ionic cordova build ios --prod 
     * Open the “.xcodeproj” file in “platforms/ios/” in Xcode
     * Connect your phone via USB and select it as the run target
     * Click the play button in Xcode to try to run your app
 
-* **Backend: ** 
+* **Backend:**
   * ** Run the commands: **
      * pip install waitress
      * waitress-serve --call 'flaskr:create_app'
