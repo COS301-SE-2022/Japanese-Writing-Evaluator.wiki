@@ -71,7 +71,13 @@ Angular is a  fully-fledged framework therefore it will be easier to work with i
 
 
 ### PostgreSQL
-
+* Overview
+    * PostgreSQL is an open-source relational; database management system which accompanies extensibility and SQL compliance.
+* Pors:
+    * Open_Source
+    * Supportive Community
+* Cons:
+    * It is not suitable for storing image
 ### Firebase
 Overview - Firebase is an app development platform which assists the developers in growing and building app which can also help in cross platform development. It includes an array of functionality from google cloud storage, databases and also built in functions that can be run from the service itself.
 
