@@ -120,14 +120,16 @@ After you have completed all installation steps, you can do the following:
 
   * Run the following prerequisites for backend:
     * Start by running the command cd backend, to navigate to the backend folder
-
+    ![backendc](https://user-images.githubusercontent.com/49733146/181655069-fdc97066-5709-46ad-af8b-3dfe9e1f410a.png)
 
 
     * Once you are in the backend folder, run the command pip install -r requirements.txt
+    ![pip](https://user-images.githubusercontent.com/49733146/181655222-b8cc4a72-0ace-47e8-9734-9d2ed23d879f.png)
 
 
   * Run the following prerequisites for frontend:
     * Start by installing the node packages by running yarn install
+    ![yarn](https://user-images.githubusercontent.com/49733146/181655302-6d03480b-1845-490c-95ff-cc9202d25a34.png)
 
 
 
@@ -135,21 +137,12 @@ After you have completed all installation steps, you can do the following:
 * If you prefer using your terminal
   * To run backend do the following:
     * run the following command yarn api
+    ![api](https://user-images.githubusercontent.com/49733146/181656128-1abf25ce-8a8d-4006-91e3-46c588641726.png)
 
 
    * To run frontend do the following:
      * Run the command yarn start
-
-		
-* If you prefer using your IDE:
-  * To run backend do the following:
-    * Run the following command yarn api
-
-
-
-  * To run frontend do the following:
-    * Run the command yarn start
-
+     ![star](https://user-images.githubusercontent.com/49733146/181655899-dadc2265-cbad-450e-b195-64933b280670.png)
 
 
 ### Production mode: 
