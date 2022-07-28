@@ -21,12 +21,14 @@ The user should be someone who is interested in learning Japanese. The user shou
 * A person who can grant access to their storage and camera 
 
 # User manual 
-[User Manual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/8875002/User.Manual.pdf)
+[UserManual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/9214252/UserManual.pdf)
 
 # Functional requirements
 
 * R1: The user should be able to upload an image of a written symbol.
-* R2: Suggestions on symbols the user could attempt
+* R2: Suggestions on symbols the use
+[UserManual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/9214252/UserManual.pdf)
+r could attempt
 
 * R3: The system will implement authentication:
   * R3.1: When a user logins a token is generated.
