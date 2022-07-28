@@ -309,7 +309,7 @@ Service Contract Name:
 ### Quality requirements
 
 * Reliability:
-> In terms of reliability the user obviously expects the system to be reliable when giving feedback, thus the AI we create will have a high accuracy rate.
+> Our system is an education based system therefore our character recognition should have a high accuracy rate of 95% for each character the user uploads. The feedback received from the AI on the character that is being practiced by the user should be accurate..
 * Availability:
 > For any system availability is important because what is the point of the system if it is not always available.
 > We plan to have the system available 95% of the time.
