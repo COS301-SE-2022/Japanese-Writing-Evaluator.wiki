@@ -322,11 +322,11 @@ Service Contract Name:
 > We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
 > We plan to achieve this by creating a UI that is easy to use and very functional.
 * Security:
-> In terms of security the system does not have a lot of sensitive information thus integrity is not prioritised, however, we can practise it in the sense of protecting user login information.
+> In terms of security the system does not have a lot of sensitive information thus integrity is not prioritized, however, we can practice it in the sense of protecting user login information.
 > It is However very important to secure the system as a whole. The low coupling of the system adds a layer of security in that corrupting a part of the system will not affect the system as a whole.
 > We also plan to use prepared statements to prevent SQL injection.
 * Maintainability:
-> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily.
+> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily. And because our system will be loosely coupled, it makes it easier for us to maintain the system by working on one component without affecting the other
 * Reusability:
  > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
  > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
