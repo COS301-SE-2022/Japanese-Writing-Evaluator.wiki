@@ -36,15 +36,14 @@ The user should be someone who is interested in learning Japanese. The user shou
 
 * R4: The AI will be able to evaluate the image the user uploaded:
   * R4.1: The uploaded symbol should be evaluated by detecting the strokes in the image. 
-  * R4.2: Characters must match counterparts in the image.
-  * R4.3: The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
-  * R4.4: Highlight which strokes and relations do not match precisely by comparing them to that of the database.
-  * R4.5: The software should detect a character of an uploaded image without specifying what character it is supposed to be.
-  * R4.6: Identifying the writing style based on the uploaded image.
-  * R4.7: Able to evaluate if the image uploaded is acceptable in order to assess.
-  * R4.8: Must work for the hiragana alphabet. It can be limited to a small set of characters.
-  * R4.9: Let it work for katakana and a few kanji.
-  * R4.10: Various strokes must be matched against their counterparts in the image.
+  * R4.2: The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
+  * R4.3: Highlight which strokes and relations do not match precisely by comparing them to that of the database.
+  * R4.4: The software should detect a character of an uploaded image without specifying what character it is supposed to be.
+  * R4.5: Identifying the writing style based on the uploaded image.
+  * R4.6: Able to evaluate if the image uploaded is acceptable in order to assess.
+  * R4.7: Must work for the hiragana alphabet. It can be limited to a small set of characters.
+  * R4.8: Let it work for katakana.
+  * R4.9: Let it work for kanji.
 
 * R5: The system will give the user feedback:
   * R5.1: Show how the strokes can be adjusted to score better.
