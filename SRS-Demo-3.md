@@ -327,8 +327,8 @@ Service Contract Name:
 * Maintainability:
 > We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily. And because our system will be loosely coupled, it makes it easier for us to maintain the system by working on one component without affecting the other
 * Reusability:
- > How the software will be built: the front-end and the beck-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
- > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system.
+ > How the software will be built: the front-end and the back-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
+ > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system. We want to achieve a reusability rate of around 90% so that components of the system can be reused across other foreign systems.
 * Performance:
  > 
 
