@@ -313,10 +313,11 @@ Service Contract Name:
 > For any system availability is important because what is the point of the system if it is not always available.
 > We plan to have the system available 95% of the time.
 > We hope to also host the system with a third party that has multiple servers so that if one is down the is always back up also.
+
 * Scalability:
+> The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable. 
+> With the help of our architecture we plan to give the system the ability to process 150 requests at once without failure.
 
-
-> The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable and can be used by multiple clients at a time.
 * Usability:
 > We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
 > We plan to achieve this by creating a UI that is easy to use and very functional.
