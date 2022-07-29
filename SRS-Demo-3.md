@@ -340,5 +340,6 @@ Service Contract Name:
 
 
 # Trace-ability matrix
-![matrix](https://user-images.githubusercontent.com/73443014/181674109-d2d5c5b8-6979-4478-9492-21c5a2386570.png)
+
+![tm](https://user-images.githubusercontent.com/73443014/181674363-754dbe8e-d07a-4912-ae58-731b48a4fd85.png)
 
