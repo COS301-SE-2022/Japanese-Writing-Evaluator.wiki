@@ -30,7 +30,7 @@ Our system is built on  loose coupling  such that if the circumstances change th
 Our system's architecture is based on the n-tier architecture which encourages low coupling, this makes our system easy to maintain the system as a whole when there are issues. Within the presentation layer we use component-based architecture which makes it easy to update or fix a component without affecting any other component
 
 ### Scalability
-Our system uses microservices for as our backend architecture thus allowing for higher scalability. Furthermore our front end also uses component base as an architecture thus further increasing our level of scalability. With how our system is structured we can easily add new features by adding a new microservice and component without disrupting the rest of the system. Thus, making it easy to increase our features in future. Our aim is for our system to be able to handle without failure 150 request at a time.
+Our system uses microservices as our backend architecture and component base as an architecture which allows us to add new features by simply creating new microservices and components without disrupting the rest of the system. Thus, increasing our system’s scalability,  in that it is easy to increase our features. Our aim is for our system to be able to handle 150 requests without failure.
 
 ## Architectural design & pattern
 ![Architecture Diagram](https://user-images.githubusercontent.com/100767058/172958603-d4f09500-c3f2-4c6b-b578-1e842d95e655.jpg)
