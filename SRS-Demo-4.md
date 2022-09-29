@@ -37,18 +37,17 @@ The user should be someone who is interested in learning Japanese. The user shou
 * R4: The AI will be able to evaluate the image the user uploaded:
   * R4.1: The uploaded symbol should be evaluated by detecting the strokes in the image. 
   * R4.2: The software should then evaluate the relationship between the detected strokes and provide a score based on how well it matches the rules.
-  * R4.3: Highlight which strokes and relations do not match precisely by comparing them to that of the database.
+  * R4.3: Highlight strokes that make up the character.
   * R4.4: The software should detect a character of an uploaded image without specifying what character it is supposed to be.
-  * R4.5: Identifying the writing style based on the uploaded image.
-  * R4.6: Able to evaluate if the image uploaded is acceptable in order to assess.
-  * R4.7: Must work for the hiragana alphabet. It can be limited to a small set of characters.
-  * R4.8: Let it work for katakana.
-  * R4.9: Let it work for kanji.
+  * R4.5: Able to evaluate if the image uploaded is acceptable in order to assess.
+  * R4.6: Must work for the hiragana alphabet. It can be limited to a small set of characters.
+  * R4.7: Let it work for katakana.
+  * R4.8: Let it work for kanji.
 
 * R5: The system will give the user feedback:
-  * R5.1: Show how the strokes can be adjusted to score better.
+  * R5.1: Show user image in comparison to the accurate character.
   * R5.2: The image and score will be stored to track progress.
-  * R5.3: Send a weekly email to the user entailing their progress over the week.
+  * R5.3: Send a weekly email to the user entailing their overall progress each week.
 
 * R6: Adapt the homepage to display characters that are specifically requested for practice.
 
@@ -307,39 +306,46 @@ Service Contract Name:
 
 ### Quality requirements
 
-* Reliability:
-> Our system is an education based system therefore our character recognition should have a high accuracy rate of 95% for each character the user uploads. The feedback received from the AI on the character that is being practiced by the user should be accurate..
+* Usability:
+> We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
+> We plan to achieve this by creating a UI that is easy to use and very functional.
+
+* Accuracy:
+> Our system is an education based system therefore our character recognition should have a high accuracy rate of 95% for each character the user uploads. The feedback received from the AI on the character that is being practiced by the user should be accurate.
+
 * Availability:
 > For any system availability is important because what is the point of the system if it is not always available.
 > We plan to have the system available 95% of the time.
 > We hope to also host the system with a third party that has multiple servers so that if one is down the is always back up also.
 
+* Reusability:
+ > How the software will be built: the front-end and the back-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
+ > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system. We want to achieve a reusability rate of around 90% so that components of the system can be reused across other foreign systems.
+
+* Maintainability:
+> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily. And because our system will be loosely coupled, it makes it easier for us to maintain the system by working on one component without affecting the other
+
 * Scalability:
 > The system has the potential to be used by multiple people at a time so it is important to make sure it is scalable. 
 > With the help of our architecture we plan to give the system the ability to process 150 requests at once without failure.
 
-* Usability:
-> We plan to have a system that is easy to use for our client with the idea in mind that the users could be people how are not that used to technology and all age groups
-> We plan to achieve this by creating a UI that is easy to use and very functional.
 * Security:
 > In terms of security the system does not have a lot of sensitive information thus integrity is not prioritized, however, we can practice it in the sense of protecting user login information.
 > It is However very important to secure the system as a whole. The low coupling of the system adds a layer of security in that corrupting a part of the system will not affect the system as a whole.
 > We also plan to use prepared statements to prevent SQL injection.
-* Maintainability:
-> We plan to have user feedback so that we will try to update the system frequently to make maintaining the system quite easily. And because our system will be loosely coupled, it makes it easier for us to maintain the system by working on one component without affecting the other
-* Reusability:
- > How the software will be built: the front-end and the back-end are loosely coupled which means if ever the need arises in the future to change or use some part of the system in another system all the other parts will not be affected.
- > Also the AI is part of the back-end however it is not exactly aware of the backend and neither is the backend so it will be easy to reuse the AI in another system. We want to achieve a reusability rate of around 90% so that components of the system can be reused across other foreign systems.
-* Performance:
- > 
+
 
 # Use Case Diagram
 ## Change Display Character
 ![change_display_char](https://user-images.githubusercontent.com/73443014/172984947-3b769fd7-fbd6-4234-a7e0-03bd7b34ad24.png)
+
 ## UploadImage
 ![UploadImage](https://user-images.githubusercontent.com/73443014/172984957-55f59a5c-6ac8-4d20-91ad-5c2a2fd84021.png)
 
-
 # Trace-ability matrix
-
 ![tm](https://user-images.githubusercontent.com/73443014/181674363-754dbe8e-d07a-4912-ae58-731b48a4fd85.png)
+
+# Deployment model
+![WhatsApp Image 2022-09-29 at 8 51 35 AM](https://user-images.githubusercontent.com/100767058/192960067-2dac9efd-3afc-4951-a7e7-35419bed1b26.jpeg)
+
+
