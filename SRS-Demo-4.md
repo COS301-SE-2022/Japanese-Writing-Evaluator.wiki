@@ -21,7 +21,8 @@ The user should be someone who is interested in learning Japanese. The user shou
 * A person who can grant access to their storage and camera 
 
 # User manual 
-[UserManual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/9214252/UserManual.pdf)
+[User Manual.pdf](https://github.com/COS301-SE-2022/Japanese-Writing-Evaluator/files/9671916/User.Manual.pdf)
+
 
 # Functional requirements
 
