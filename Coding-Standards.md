@@ -5,7 +5,8 @@
 2. Naming conventions must be meaningful and not generic.   
 3. When making a function the open bracket must be inline with the function name.   
 4. Every functions when created must have a comment that has:    
-> * A to do comment, in the following format, TODO: What needs to be done, #Issue Number, Who it is assigned to for example: TODO: upload an image to firebase, #23, Sechaba Mache   
+> * A to do comment, in the following format, TODO: What needs to be done, #Issue Number, Who it is assigned to for example: 
+> > TODO: upload an image to firebase, #23, Sechaba Mache   
 > * A description of what the function does   
 
 
@@ -23,3 +24,4 @@
 > * 200 - OK
 > * 401 - Request Failed
 > * 409 - Conflict
+> * 404 - Forbidden
