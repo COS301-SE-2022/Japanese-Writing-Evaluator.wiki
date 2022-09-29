@@ -30,8 +30,10 @@ Our system uses micro services which aids us by faster deployment and troublesho
 ### Scalability
 Our system uses microservices as our backend architecture and component base as an architecture which allows us to add new features by simply creating new microservices and components without disrupting the rest of the system. Thus, increasing our system’s scalability,  in that it is easy to increase our features. Our aim is for our system to be able to handle 150 requests without failure.
 
-## Architectural design & pattern
-![WhatsApp Image 2022-07-28 at 7 22 29 PM](https://user-images.githubusercontent.com/100767058/181604669-1acf4cda-5b87-42b7-a54a-823f44e23d3b.jpeg)
+## Architectural design
+![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/93662067/192958825-979107f4-0a92-4892-a695-040fdb1d3acc.png)
+ & pattern
+
 
 
 ## Architectural constraints
